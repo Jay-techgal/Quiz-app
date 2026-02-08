@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="app">
+            <div id="welcomePage">
+                <h1 id="welcome">  Test Your Knowledge!  </h1>
+                <p id="" >Think fast.Choose wisely
+                </p>
+                <button id="startBtn">Start</button>
+            </div>
+            <div id="rulesPage" style="display: none;">
+                <h2 id="rules">Quiz Rules</h2>
+                <ul>
+                    <li>Select one answer for each question,then tap Check to see if 
+                        it's right.
+                    </li>
+                    <li>Once you check an answer,it can't be changed.</li>
+                    <li> Tap Next to move on to the next question.</li>
+                </ul>
+                <div id="firstButtons">
+                <button id="startAnywayBtn">Start Anyway</button>
+                <button id="exitBtn">Exit</button>
+                </div>
+            </div>
+              <div id="questionPage"  style="display: none;"> 
+                <h2 id= "question"></h2>
+                <p id= "timer">Time: 10s</p>
+                <div id="options"> </div>
+                <p id="warningText" style="color: red; display: none;">Please select an answer</p>
+              
+              <div id="secondButtons">
+                  <button id="checkBtn" type="button" style="display: none;"> Check
+                </button>
+               <button id="nextBtn" type="button" style="display: none;" type="button">Next</button>
+               </div>
+            </div>
+        <div id="scorePage" style="display: none;">
+            <div id="showScore">
+            <h2>Your Score</h2>
+            <p id="finalScore"> </p>
+            <div id="thirdButtons">
+            <button id="restartBtn">Start Over</button>    
+            <button id="exitScoreBtn">Exit</button>
+            </div>
+            </div>
+            </div> 
+        </div>
+        <script src="script.js"></script>
+</body>
+</html>
