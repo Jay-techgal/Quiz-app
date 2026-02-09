@@ -38,6 +38,31 @@ const questions = [
         question: "Which planet is known as the Red Planet?",
         options : ["Mars", "Jupiter" , "Saturn", "Earth"],
         answer:"Mars"
+    },
+    {
+        question:"  What does CPU stand for in computers?",
+        options : ["Central Processing Unit" , "Computer Personal Unit" ,"Central Power Unit" , "Control Processing Unit"],
+        answer : "Central Processing Unit"
+    },
+    {
+       question : "Who is known as the 'King of Pop'?",
+       options: ["Elvis Presely" , "Micheal Jackson" , "Justin Beiber" , "Prince"],
+       answer : "Micheal Jackson"
+    },
+    {
+        question : "Water boils at what temperature at sea level?",
+        options: ["90oC", "100oC" ,"120oC" , "80oC"],
+        answer: "100oC"
+    },
+    {
+        question : "In which movie would you hear the phrase 'May the Force be with you'?",
+        options :["Star Trek","Star Wars" , "Avengers", " Guardians of the Galaxy"],
+        answer : "Star Wars"
+    },
+    {
+        question: "Which shape has 6 sides?",
+        options : [ "Pentagon" , "Hexagon" , "Heptagon" , "Octagon"],
+        answer : "Hexagon"
     }
 ]
 let currentQuestionIndex = 0;
